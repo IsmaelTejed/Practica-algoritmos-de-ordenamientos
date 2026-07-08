@@ -16,26 +16,21 @@ namespace AlgoritmosDeOrdenacion
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("==================================================");
-            Console.WriteLine("        EJERCICIO 1: BUBBLE SORT (LIBROS)         ");
-            Console.WriteLine("==================================================");
+            
+            Console.WriteLine("        EJERCICIO 1: BUBBLE SORT         ");
             BubbleSortLibros();
 
-            Console.WriteLine("\n==================================================");
-            Console.WriteLine("      EJERCICIO 2: SELECTION SORT (PRECIOS)       ");
-            Console.WriteLine("==================================================");
+            Console.WriteLine("      EJERCICIO 2: SELECTION SORT       ");
             SelectionSortPrecios();
 
-            Console.WriteLine("\n==================================================");
-            Console.WriteLine("      EJERCICIO 3: INSERTION SORT (TIEMPOS)       ");
-            Console.WriteLine("==================================================");
+            Console.WriteLine("      EJERCICIO 3: INSERTION SORT       ");
             InsertionSortTiempos();
 
             Console.WriteLine("\nPresiona cualquier tecla para salir...");
             Console.ReadKey();
         }
 
-        // --- Lógica del Ejercicio 1 ---
+        // --- Ejercicio 1 ---
         static void BubbleSortLibros()
         {
             List<Libro> libros = new List<Libro>
@@ -64,7 +59,7 @@ namespace AlgoritmosDeOrdenacion
             }
         }
 
-        // --- Lógica del Ejercicio 2 ---
+        // ---  Ejercicio 2 ---
         static void SelectionSortPrecios()
         {
             int[] precios = { 250, 120, 75, 300, 100, 180, 90, 220 };
@@ -93,7 +88,7 @@ namespace AlgoritmosDeOrdenacion
             Console.WriteLine("Arreglo final ordenado: " + string.Join(", ", precios));
         }
 
-        // --- Lógica del Ejercicio 3 ---
+        // --- Ejercicio 3 ---
         static void InsertionSortTiempos()
         {
             int[] tiempos = { 58, 54, 60, 52, 57, 56, 59 };
